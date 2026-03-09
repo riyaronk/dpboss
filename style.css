@@ -1,0 +1,113 @@
+ body {
+            font-family: 'Poppins', sans-serif;
+            /* Gradient background matching the brand feel */
+            background: linear-gradient(180deg, #a5b3f1 0%, #f668dc 40%, #0c0f8c 100%);
+            min-height: 100vh;
+            color: white;
+            padding-bottom: 50px;
+        }
+
+        /* Circular Logo Styling */
+        .logo-container {
+            margin-top: 30px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .main-logo {
+            width: 150px; /* Adjusted size for the circular logo */
+            height: 150px;
+            
+        }
+
+        .download-btn {
+            background-color: #3b9f3f;
+            border: none;
+            font-weight: bold;
+            font-size: 1.3rem;
+            padding: 15px 0;
+            width: 100%;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .download-btn:hover {
+            background-color: #45a049;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+        .features-card {
+            border: 2px dashed rgba(255, 255, 255, 0.5);
+            border-radius: 20px;
+            padding: 25px;
+            margin-top: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+        }
+
+        .rate-row {
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .feature-list-item {
+            font-size: 1rem;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .feature-list-item span {
+            margin-right: 12px;
+            font-size: 1.2rem;
+        }
+
+        .btn-download {
+      position: relative;
+      background-color: #d1d1d1;
+      color: black;
+      font-weight: bold;
+      border-radius: 10px;
+      padding: 12px 25px;
+      box-shadow: 0px 0px 15px rgba(125, 3, 195, 0.7);
+      z-index: 1;
+      /* keep button above ripple */
+    }
+
+    /* Ripple effect outside */
+    .btn-download::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 250px;
+      height: 40px;
+      background: rgba(193, 193, 8, 0.4);
+      border-radius: 10px;
+      transform: translate(-50%, -50%) scale(0);
+      opacity: 0;
+      z-index: -1;
+      /* behind button */
+      animation: rippleOutside 2s infinite ease-out;
+    }
+
+    @keyframes rippleOutside {
+      0% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0.6;
+      }
+
+      70% {
+        transform: translate(-50%, -50%) scale(3.5);
+        opacity: 0;
+      }
+
+      100% {
+        transform: translate(-50%, -50%) scale(1);
+        opacity: 0;
+      }
+    }
